@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn>=1.2
+xgboost
+shap
+imbalanced-learn
+scipy
+matplotlib
+notebook
+ipykernel
